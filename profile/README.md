@@ -8,17 +8,23 @@ We're a product-and-engineering studio. **500+ projects** delivered across web, 
 
 ## 🤖 DMAI - our AI studio
 
-We build **AI Pods**: focused AI agents that do real engineering and sales work, with human oversight, guardrails and an audit trail by default. We run our own on them every day. The code is open-source and free to self-host - and we'll set it up, host it, or white-label it for you.
+We build **AI Pods**: focused, open-source AI agents that do real work, with human oversight and guardrails. The code is free to self-host - and we'll set it up, host it, or white-label it for you.
 
-### 🎙️ RealVoice
-**The free AI voice agent that calls and qualifies your real-estate leads - 24/7.** Qualifies buyers and sellers over the phone (Twilio + Claude), scores them, and hands your team CRM-ready lead cards. Runs with zero API keys in a mock demo.
+### 🏢 Enterprise
 
-🔗 **[github.com/DM-WebSoft-LLP/realvoice](https://github.com/DM-WebSoft-LLP/realvoice)**
+**[ERPilot](https://github.com/DM-WebSoft-LLP/erpilot)** - the AI copilot for your ERP. Talk to your ERPNext/Odoo data in plain English: instant analytics, anomaly alerts (overdue AR, low stock, margins), drafted docs, and record extraction. Read-only by default.
 
-### 🧩 PodPress
-**The WordPress dev agent that learns your codebase.** It detects any theme and its conventions, generates dev-grade Gutenberg or ACF blocks that match, self-verifies against WordPress standards, and only writes code after a human approves the diff.
+### 📞 Sales & front office
 
-🔗 **[github.com/DM-WebSoft-LLP/podpress](https://github.com/DM-WebSoft-LLP/podpress)**
+- **[RealVoice](https://github.com/DM-WebSoft-LLP/realvoice)** - AI voice agent that calls and qualifies your real-estate leads 24/7 (Twilio + Claude).
+- **[LeadReply](https://github.com/DM-WebSoft-LLP/leadreply)** - drafts an instant, on-brand reply (email + SMS) to every inbound lead, scored and CRM-ready.
+- **[ReviewReply](https://github.com/DM-WebSoft-LLP/reviewreply)** - drafts on-brand replies to your Google/Yelp reviews and flags the ones that need a human.
+
+### 🧩 Developer
+
+**[PodPress](https://github.com/DM-WebSoft-LLP/podpress)** - the WordPress dev agent that learns your codebase and writes theme-matched Gutenberg/ACF blocks, behind a human-approval gate.
+
+*Every pod runs with zero API keys in a mock demo - clone and try it in 10 seconds.*
 
 ---
 
@@ -27,7 +33,7 @@ We build **AI Pods**: focused AI agents that do real engineering and sales work,
 - **Full-stack product engineering** - web, mobile, backend, data and AI
 - **White-label development** for agencies and product teams
 - **AI agents & automation** built for production, not demos
-- **Adaptive, dev-grade AI** that learns a codebase instead of generating from scratch
+- **ERP implementation** (ERPNext / Odoo) with an AI layer on top
 
 ---
 
@@ -35,6 +41,6 @@ We build **AI Pods**: focused AI agents that do real engineering and sales work,
 
 **[dmwebsoft.com](https://www.dmwebsoft.com)**  ·  ✉️ [bhargav@dmwebsoft.com](mailto:bhargav@dmwebsoft.com)  ·  💬 WhatsApp [+91 97128 00450](https://wa.me/919712800450)
 
-Open to product partnerships, white-label engineering and AI builds.
+Open to product partnerships, white-label engineering, AI builds and ERP implementation.
 
 <sub>Built with care. Shipped with discipline.</sub>

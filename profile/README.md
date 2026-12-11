@@ -33,6 +33,8 @@ We build **AI Pods**: focused AI agents that do real engineering and sales work,
 
 ## 🌐 Connect
 
-**[dmwebsoft.com](https://www.dmwebsoft.com)** · Open to product partnerships, white-label engineering and AI builds.
+**[dmwebsoft.com](https://www.dmwebsoft.com)**  ·  ✉️ [bhargav@dmwebsoft.com](mailto:bhargav@dmwebsoft.com)  ·  💬 WhatsApp [+91 97128 00450](https://wa.me/919712800450)
+
+Open to product partnerships, white-label engineering and AI builds.
 
 <sub>Built with care. Shipped with discipline.</sub>

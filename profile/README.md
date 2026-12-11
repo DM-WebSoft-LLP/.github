@@ -10,6 +10,18 @@ We're a product-and-engineering studio. **500+ projects** delivered across web, 
 
 We build **AI Pods**: focused, open-source AI agents that do real work, with human oversight and guardrails. The code is free to self-host - and we'll set it up, host it, or white-label it for you.
 
+### ⭐ Featured · WordPress MCP Server
+
+![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-0A0A0A?style=flat&logo=anthropic&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![19 tools](https://img.shields.io/badge/tools-19-5A4FCF?style=flat)
+![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat)
+![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat)
+
+**Let Claude — or any MCP client — read and manage your WordPress & WooCommerce site in plain English.** 19 tools over the WP REST API (posts, pages, users, media, products, orders), built on the official MCP SDK, with a zero-setup mock mode and a read-only safety guard. MCP is the fastest-growing niche in developer tooling right now — this is our free, open-source entry.
+
+🔗 **[github.com/DM-WebSoft-LLP/wordpress-mcp](https://github.com/DM-WebSoft-LLP/wordpress-mcp)**
+
 ### 🏢 Enterprise
 
 **[ERPilot](https://github.com/DM-WebSoft-LLP/erpilot)** - the AI copilot for your ERP. Talk to your ERPNext/Odoo data in plain English: instant analytics, anomaly alerts (overdue AR, low stock, margins), drafted docs, and record extraction. Read-only by default.

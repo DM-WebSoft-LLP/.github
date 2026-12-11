@@ -20,9 +20,10 @@ We build **AI Pods**: focused, open-source AI agents that do real work, with hum
 - **[LeadReply](https://github.com/DM-WebSoft-LLP/leadreply)** - drafts an instant, on-brand reply (email + SMS) to every inbound lead, scored and CRM-ready.
 - **[ReviewReply](https://github.com/DM-WebSoft-LLP/reviewreply)** - drafts on-brand replies to your Google/Yelp reviews and flags the ones that need a human.
 
-### 🧩 Developer
+### 🧩 Developer & connectors
 
-**[PodPress](https://github.com/DM-WebSoft-LLP/podpress)** - the WordPress dev agent that learns your codebase and writes theme-matched Gutenberg/ACF blocks, behind a human-approval gate.
+- **[WordPress MCP Server](https://github.com/DM-WebSoft-LLP/wordpress-mcp)** - connect Claude (or any MCP client) to your WordPress & WooCommerce site: 19 tools to read and manage posts, pages, users, media, products and orders in plain English.
+- **[PodPress](https://github.com/DM-WebSoft-LLP/podpress)** - the WordPress dev agent that learns your codebase and writes theme-matched Gutenberg/ACF blocks, behind a human-approval gate.
 
 *Every pod runs with zero API keys in a mock demo - clone and try it in 10 seconds.*
 
@@ -32,7 +33,7 @@ We build **AI Pods**: focused, open-source AI agents that do real work, with hum
 
 - **Full-stack product engineering** - web, mobile, backend, data and AI
 - **White-label development** for agencies and product teams
-- **AI agents & automation** built for production, not demos
+- **AI agents, MCP servers & automation** built for production, not demos
 - **ERP implementation** (ERPNext / Odoo) with an AI layer on top
 
 ---

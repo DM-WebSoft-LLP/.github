@@ -8,9 +8,14 @@ We're a product-and-engineering studio. **500+ projects** delivered across web, 
 
 ## 🤖 DMAI - our AI studio
 
-We build **AI Pods**: focused AI agents that do real engineering work, with human oversight, guardrails and an audit trail by default. We run our own on them every day.
+We build **AI Pods**: focused AI agents that do real engineering and sales work, with human oversight, guardrails and an audit trail by default. We run our own on them every day. The code is open-source and free to self-host - and we'll set it up, host it, or white-label it for you.
 
-### Featured: PodPress
+### 🎙️ RealVoice
+**The free AI voice agent that calls and qualifies your real-estate leads - 24/7.** Qualifies buyers and sellers over the phone (Twilio + Claude), scores them, and hands your team CRM-ready lead cards. Runs with zero API keys in a mock demo.
+
+🔗 **[github.com/DM-WebSoft-LLP/realvoice](https://github.com/DM-WebSoft-LLP/realvoice)**
+
+### 🧩 PodPress
 **The WordPress dev agent that learns your codebase.** It detects any theme and its conventions, generates dev-grade Gutenberg or ACF blocks that match, self-verifies against WordPress standards, and only writes code after a human approves the diff.
 
 🔗 **[github.com/DM-WebSoft-LLP/podpress](https://github.com/DM-WebSoft-LLP/podpress)**

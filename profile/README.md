@@ -10,7 +10,19 @@ We're a product-and-engineering studio. **500+ projects** delivered across web, 
 
 We build **AI Pods**: focused, open-source AI agents that do real work, with human oversight and guardrails. The code is free to self-host - and we'll set it up, host it, or white-label it for you.
 
-### ⭐ Featured · WordPress MCP Server
+### ⭐ Featured · GroundRAG — RAG you can trust
+
+![Python](https://img.shields.io/badge/Python-3.9--3.12-3776AB?style=flat&logo=python&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-grounded-5A4FCF?style=flat)
+![Citations](https://img.shields.io/badge/citations-enforced-success?style=flat)
+![Zero deps](https://img.shields.io/badge/runtime%20deps-0-success?style=flat)
+![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat)
+
+**Most "chat with your documents" tools hallucinate. GroundRAG refuses instead.** Every answer is grounded in your documents and cites its sources — and when the answer isn't there, it says so instead of inventing one, with a built-in faithfulness eval to prove the guardrails work. Zero-key, zero-dependency Python. RAG is the hottest AI-agent category right now — this is our trustworthy, open-source entry.
+
+🔗 **[github.com/DM-WebSoft-LLP/groundrag](https://github.com/DM-WebSoft-LLP/groundrag)**
+
+### ⭐ Also featured · WordPress MCP Server
 
 ![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-0A0A0A?style=flat&logo=anthropic&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -34,6 +46,7 @@ We build **AI Pods**: focused, open-source AI agents that do real work, with hum
 
 ### 🧩 Developer & connectors
 
+- **[GroundRAG](https://github.com/DM-WebSoft-LLP/groundrag)** - trustworthy RAG: grounded answers with enforced citations, refusal instead of hallucination, and a built-in faithfulness eval. Zero-key, zero-dependency Python.
 - **[WordPress MCP Server](https://github.com/DM-WebSoft-LLP/wordpress-mcp)** - connect Claude (or any MCP client) to your WordPress & WooCommerce site: 19 tools to read and manage posts, pages, users, media, products and orders in plain English.
 - **[PodPress](https://github.com/DM-WebSoft-LLP/podpress)** - the WordPress dev agent that learns your codebase and writes theme-matched Gutenberg/ACF blocks, behind a human-approval gate.
 
